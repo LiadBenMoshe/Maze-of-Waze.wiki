@@ -13,12 +13,12 @@ Welcome to the our Waze of Maze wiki!
 | 6   | 2487     | 85   |
 | 7    | 4938       | 429     |
 | 8   | 2202     | 38    |
-| git diff     | git diff       | git diff      |
 | 9   | 4764     | 600   |
 | git diff     | git diff       | git diff      |
-| git status   | git status     | git status    |
 | git diff     | git diff       | git diff      |
 | git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
+| 15   | 3606   | 326   |
 | git diff     | git diff       | git diff      |
 | git status   | git status     | git status    |
 | git diff     | git diff       | git diff      |
