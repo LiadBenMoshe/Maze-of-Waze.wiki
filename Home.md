@@ -14,7 +14,7 @@ Our Automatic player best scores is:
 | 7    | 4938       | 429     |
 | 8   | git status     | git status    |
 | git diff     | git diff       | git diff      |
-| git status   | git status     | git status    |
+| 9   | 4764     | 600   |
 | git diff     | git diff       | git diff      |
 | git status   | git status     | git status    |
 | git diff     | git diff       | git diff      |
