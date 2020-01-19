@@ -2,6 +2,7 @@ Welcome to the our Waze of Maze wiki!
 ----
 #### Our Automatic player best scores is:
 ---
+<a href="https://ibb.co/Fn1sKfk"><img src="https://i.ibb.co/kMT3xrV/auto-game.png" alt="auto-game" border="0"></a>
 | Scenario | Moves | Grade |
 |  :---:        |     :---:      |      :---:  |
 | 0  | 2354     | 194    |
